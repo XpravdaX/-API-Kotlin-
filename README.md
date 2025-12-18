@@ -189,7 +189,7 @@ class ChatWebSocketService(private val token: String) {
             auth = jsonObjectOf("token" to token)
         }
         
-        socket = IO.socket("http://localhost:8080", options)
+        socket = IO.socket("http://localhost--------", options)
         
         socket?.on(Socket.EVENT_CONNECT) {
             println("Connected to chat")
@@ -297,7 +297,7 @@ interface MessengerApiService {
 
 ### Конфигурация Retrofit
 object RetrofitClient {
-    private const val BASE_URL = "http://localhost:8080/api/v1/"
+    private const val BASE_URL = "http://localhost:---------"
     
     private val okHttpClient = OkHttpClient.Builder()
         .addInterceptor { chain ->
