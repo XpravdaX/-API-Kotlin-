@@ -3,7 +3,7 @@
 ## Базовые настройки
 
 **Базовый URL:**
-const val BASE_URL = "http://localhost:8080/api/v1"
+const val BASE_URL = "http://localhost:------"
 
 **Заголовки:**
 const val CONTENT_TYPE_JSON = "application/json"
